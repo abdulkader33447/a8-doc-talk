@@ -7,7 +7,6 @@ const MainLayout = () => {
   return (
     <div className="bg-[#EFEFEF]">
       <Navbar />
-      <h1>main</h1>
       <Outlet />
       <Footer />
     </div>

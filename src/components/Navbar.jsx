@@ -1,13 +1,14 @@
 import React from "react";
 import logo from "../assets/logo.png";
+import { Link } from "react-router";
 
 const Navbar = () => {
   return (
     <div>
-      <div className="navbar px-0 bg-[#EFEFEF] w-10/12 mx-auto">
+      <div className="navbar px-0  bg-[#EFEFEF] sm:w-10/12 w-11/12 mx-auto">
         <div className="navbar-start">
           <div className="dropdown">
-            <div tabIndex={0} role="" className="btn btn-ghost sm:hidden">
+            <div tabIndex={0} role="" className="mr-2 sm:hidden">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 className="h-5 w-5"
@@ -42,13 +43,13 @@ const Navbar = () => {
               </li>
             </ul>
           </div>
-          <a className="flex cursor-pointer items-center justify-center">
+          <div className="flex cursor-pointer items-center justify-center">
             <img className="size-7 mr-2" src={logo} alt="" />
-            <a className="text-xl font-bold sm:block hidden">DocTalk</a>
-          </a>
+            <a href="/" className="text-2xl font-bold sm:block hidden">DocTalk</a>
+          </div>
         </div>
         <div className="navbar-center hidden sm:flex">
-          <ul className="menu menu-horizontal px-1">
+          <ul className="menu menu-horizontal px-1 text-lg">
             <li>
               <a>Home</a>
             </li>
@@ -64,7 +65,7 @@ const Navbar = () => {
           </ul>
         </div>
         <div className="navbar-end">
-          <a className="btn bg-[#176AE5] text-white rounded-full">Emergency</a>
+          <a className="btn bg-[#176AE5] text-white rounded-full sm:text-lg">Emergency</a>
         </div>
       </div>
     </div>

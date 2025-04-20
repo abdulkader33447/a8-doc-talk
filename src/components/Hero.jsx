@@ -1,9 +1,35 @@
-import React from 'react';
+import React from "react";
+import heroImgOne from "../assets/Frame 2087325956.png";
 
 const Hero = () => {
   return (
-    <div>
-      <h1>Hello Hero</h1>
+    <div className="sm:w-11/12 w-11/12 mx-auto">
+      <div className="lg:w-[1100px] mx-auto sm:gap-5 gap-4 flex flex-col items-center justify-center">
+        <h1 className="text-center lg:text-5xl md:-text-4xl text-3xl font-bold">
+          Dependable Care, Backed by Trusted Professionals.
+        </h1>
+        <p className="text-center text-gray-600">
+          Our platform connects you with verified, experienced doctors across
+          various specialties — all at your convenience. Whether it's a routine
+          checkup or urgent consultation, book appointments in minutes and
+          receive quality care you can trust.
+        </p>
+        <div className="flex items-center justify-center mb-7 sm:flex-row gap-5 flex-col">
+          <input
+            className="bg-white rounded-full md:w-[550px] lg:w-[650px] w-70 py-2 px-5 focus:outline-none"
+            type="text"
+            placeholder="Search any doctor..."
+          />
+          <button className="btn w-30 rounded-full bg-[#176AE5] text-white">
+            Search Now
+          </button>
+        </div>
+      </div>
+
+      <div className="flex sm:flex-row flex-col gap-5 items-center justify-center sm:w-10/12 w-11/12 mx-auto">
+        <img className="" src={heroImgOne} alt="" />
+        <img className="" src={heroImgOne} alt="" />
+      </div>
     </div>
   );
 };
