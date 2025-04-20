@@ -7,7 +7,7 @@ const Navbar = () => {
       <div className="navbar px-0 bg-[#EFEFEF] w-10/12 mx-auto">
         <div className="navbar-start">
           <div className="dropdown">
-            <div tabIndex={0} role="" className="btn btn-ghost lg:hidden">
+            <div tabIndex={0} role="" className="btn btn-ghost sm:hidden">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 className="h-5 w-5"
@@ -42,12 +42,12 @@ const Navbar = () => {
               </li>
             </ul>
           </div>
-          <a className="flex cursor-pointer">
-          <img className="size-7 mr-2" src={logo} alt="" />
-          <a className="text-xl font-bold sm:block hidden">DocTalk</a>
+          <a className="flex cursor-pointer items-center justify-center">
+            <img className="size-7 mr-2" src={logo} alt="" />
+            <a className="text-xl font-bold sm:block hidden">DocTalk</a>
           </a>
         </div>
-        <div className="navbar-center hidden lg:flex">
+        <div className="navbar-center hidden sm:flex">
           <ul className="menu menu-horizontal px-1">
             <li>
               <a>Home</a>

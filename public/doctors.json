@@ -1,0 +1,134 @@
+[
+  {
+    "image": "https://i.ibb.co.com/v4bg9kwF/image.jpg",
+    "name": "Dr. Arifa Sultana",
+    "education": "MBBS, FCPS (Gynae)",
+    "speciality": "Gynecology",
+    "experience": "12 years",
+    "registration_number": "BMC-10234",
+    "designation": "Consultant",
+    "workplace": "Medinova Medical Services, Dhanmondi",
+    "fee": 800
+  },
+  {
+    "image": "https://i.ibb.co.com/mFgL1zBV/image-1.jpg",
+    "name": "Dr. Tanvir Ahmed",
+    "education": "MBBS, MD (Cardiology)",
+    "speciality": "Cardiologist",
+    "experience": "15 years",
+    "registration_number": "BMC-87451",
+    "designation": "Senior Consultant",
+    "workplace": "Square Hospital, Dhaka",
+    "fee": 1200
+  },
+  {
+    "image": "https://i.ibb.co.com/gZD3DzD8/image.jpg",
+    "name": "Dr. Nusrat Jahan",
+    "education": "MBBS, DGO",
+    "speciality": "Obstetrics",
+    "experience": "8 years",
+    "registration_number": "BMC-58341",
+    "designation": "Assistant Professor",
+    "workplace": "Green Life Hospital",
+    "fee": 700
+  },
+  {
+    "image": "https://i.ibb.co.com/RGDJZt7b/image-1.jpg",
+    "name": "Dr. Mahfuz Rahman",
+    "education": "MBBS, FCPS (Surgery)",
+    "speciality": "General Surgeon",
+    "experience": "10 years",
+    "registration_number": "BMC-61289",
+    "designation": "Consultant",
+    "workplace": "Labaid Hospital",
+    "fee": 1000
+  },
+  {
+    "image": "https://i.ibb.co.com/B25Lg8XX/image.jpg",
+    "name": "Dr. Farhana Amin",
+    "education": "MBBS, MD (Pediatrics)",
+    "speciality": "Pediatrician",
+    "experience": "9 years",
+    "registration_number": "BMC-70245",
+    "designation": "Associate Professor",
+    "workplace": "Shishu Hospital",
+    "fee": 850
+  },
+  {
+    "image": "https://i.ibb.co.com/PvtjYDYW/image-1.jpg",
+    "name": "Dr. Kazi Rafiq",
+    "education": "MBBS, FCPS (Medicine)",
+    "speciality": "Internal Medicine",
+    "experience": "11 years",
+    "registration_number": "BMC-33891",
+    "designation": "Consultant",
+    "workplace": "Ibn Sina Diagnostic Center",
+    "fee": 900
+  },
+  {
+    "image": "https://i.ibb.co.com/bjJw93bv/image.jpg",
+    "name": "Dr. Sohana Hossain",
+    "education": "MBBS, MS (ENT)",
+    "speciality": "ENT Specialist",
+    "experience": "7 years",
+    "registration_number": "BMC-45876",
+    "designation": "Registrar",
+    "workplace": "Popular Diagnostic Center, Shyamoli",
+    "fee": 750
+  },
+  {
+    "image": "https://i.ibb.co.com/V08NRhG5/image-1.jpg",
+    "name": "Dr. Rahat Chowdhury",
+    "education": "MBBS, FCPS (Orthopedics)",
+    "speciality": "Orthopedic Surgeon",
+    "experience": "13 years",
+    "registration_number": "BMC-98125",
+    "designation": "Consultant",
+    "workplace": "United Hospital, Gulshan",
+    "fee": 1100
+  },
+  {
+    "image": "https://i.ibb.co.com/4ZD3rb4Y/image-2.jpg",
+    "name": "Dr. Nilufa Yasmin",
+    "education": "MBBS, MD (Neurology)",
+    "speciality": "Neurologist",
+    "experience": "14 years",
+    "registration_number": "BMC-12457",
+    "designation": "Senior Consultant",
+    "workplace": "National Institute of Neurosciences",
+    "fee": 1300
+  },
+  {
+    "image": "https://i.ibb.co.com/LXtsjzwN/image-3.jpg",
+    "name": "Dr. Abdullah Al Noman",
+    "education": "MBBS, M.Phil (Psychiatry)",
+    "speciality": "Psychiatrist",
+    "experience": "6 years",
+    "registration_number": "BMC-77890",
+    "designation": "Medical Officer",
+    "workplace": "Bangabandhu Sheikh Mujib Medical University (BSMMU)",
+    "fee": 700
+  },
+  {
+    "image": "https://i.ibb.co.com/CsJFXDQ2/image-4.jpg",
+    "name": "Dr. Tamanna Haque",
+    "education": "MBBS, FCPS (Dermatology)",
+    "speciality": "Dermatologist",
+    "experience": "10 years",
+    "registration_number": "BMC-33489",
+    "designation": "Consultant",
+    "workplace": "Evercare Hospital Dhaka",
+    "fee": 950
+  },
+  {
+    "image": "https://i.ibb.co.com/V0txSFzX/image-5.jpg",
+    "name": "Dr. Imran Kabir",
+    "education": "MBBS, MD (Nephrology)",
+    "speciality": "Nephrologist",
+    "experience": "9 years",
+    "registration_number": "BMC-99211",
+    "designation": "Associate Consultant",
+    "workplace": "Kidney Foundation Hospital",
+    "fee": 1050
+  }
+]
