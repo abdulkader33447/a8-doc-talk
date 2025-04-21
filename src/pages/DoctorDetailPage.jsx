@@ -1,5 +1,9 @@
+
+import { CircleAlert } from "lucide-react";
 import React from "react";
 import { useLoaderData, useParams } from "react-router";
+
+
 
 const DoctorDetailPage = () => {
   const data = useLoaderData();
@@ -25,7 +29,7 @@ const DoctorDetailPage = () => {
   } = singleDoctor;
 
   return (
-    <div className="sm:w-9/12 w-11/12 mx-auto mt-10">
+    <div className="sm:w-9/12 w-11/12 mx-auto my-10">
       <div className="bg-white rounded-xl text-center sm:p-20 p-5">
         <h1 className="text-3xl font-medium">Doctor’s Profile Details</h1>
         <p className="text-gray-600">
@@ -34,9 +38,9 @@ const DoctorDetailPage = () => {
           turpis imperdiet mattis donec dignissim volutpat.
         </p>
       </div>
-      <div className="bg-white rounded-xl flex sm:flex-row  flex-col sm:p-10 p-5 gap-10 my-10">
+      <div className="bg-white rounded-xl flex sm:flex-row  flex-col p-5 gap-10 my-10">
         <div>
-          <img className="rounded-xl lg:w-96" src={image} alt="" />
+          <img className="rounded-xl lg:w-[600px] h-full" src={image} alt="" />
         </div>
         <div className="w-full">
           <h1 className="text-3xl font-semibold mb-3">{name}</h1>
@@ -67,6 +71,17 @@ const DoctorDetailPage = () => {
             <span className=" text-gray-500">(incl. Vat)</span> <span className="text-[#176AE5]">Per consultation</span>
           </p>
         </div>
+      </div>
+      <div className="bg-white p-5 rounded-xl">
+        <h1 className="text-center text-xl font-bold">Book an Appointment</h1>
+        <p className="border border-dashed border-gray-400 my-4"></p>
+        <div className="flex sm:flex-row flex-col items-center sm:justify-between gap-2">
+          <h1 className="font-bold text-black sm:text-xl text-lg">Availability</h1>
+          <p className="bg-[#09982F]/15 text-[#09982F] rounded-full px-2 py-[2px] border border-[#09982F]/30">Doctor Available Today</p>
+        </div>
+        <p className="border border-dotted border-gray-400 my-4"></p>
+        <button className="bg-[#176AE5] text-white rounded-full w-full p-2 sm:text-xl text-lg hover:bg-[#176AE5]/20 hover:text-[#176AE5] border hover:border-[#176AE5]/50">Book Appointment Now</button>
+        
       </div>
     </div>
   );

@@ -17,7 +17,7 @@ export const router = createBrowserRouter([
         path: "/",
         element: <Home />,
         hydrateFallbackElement: (
-          <p>
+          <p className="text-center min-h-[calc(100vh-288px)]">
             <span className="loading loading-bars loading-xl"></span>
           </p>
         ),
@@ -27,7 +27,7 @@ export const router = createBrowserRouter([
         path: "/booking",
         Component: BookingPage,
         hydrateFallbackElement: (
-          <p>
+          <p className="text-center min-h-[calc(100vh-288px)]">
             <span className="loading loading-bars loading-xl"></span>
           </p>
         ),
@@ -35,15 +35,25 @@ export const router = createBrowserRouter([
       {
         path: "/blogs",
         Component: BlogsPage,
+        hydrateFallbackElement: (
+          <p className="text-center min-h-[calc(100vh-288px)]">
+            <span className="loading loading-bars loading-xl"></span>
+          </p>
+        ),
       },
       {
         path: "/contact",
         Component: ContactPage,
+        hydrateFallbackElement: (
+          <p className="text-center min-h-[calc(100vh-288px)]">
+            <span className="loading loading-bars loading-xl"></span>
+          </p>
+        ),
       },
       {
         path: "/doctorDetail/:id",
         hydrateFallbackElement: (
-          <p>
+          <p className="text-center min-h-[calc(100vh-288px)]">
             <span className="loading loading-bars loading-xl"></span>
           </p>
         ),
