@@ -1,6 +1,6 @@
 [
   {
-    "id":1,
+    "id": 1,
     "image": "https://i.ibb.co.com/QFHNTPLk/image.jpg",
     "name": "Dr. Arifa Sultana",
     "education": "MBBS, FCPS (Gynae)",
@@ -9,10 +9,11 @@
     "registration_number": "BMC-10234",
     "designation": "Consultant",
     "workplace": "Medinova Medical Services, Dhanmondi",
-    "fee": 800
+    "fee": 800,
+    "availability": ["Saturday", "Monday", "Wednesday"]
   },
   {
-    "id":2,
+    "id": 2,
     "image": "https://i.ibb.co.com/LD17Zjcm/image-1.jpg",
     "name": "Dr. Tanvir Ahmed",
     "education": "MBBS, MD (Cardiology)",
@@ -21,10 +22,11 @@
     "registration_number": "BMC-87451",
     "designation": "Senior Consultant",
     "workplace": "Square Hospital, Dhaka",
-    "fee": 1200
+    "fee": 1200,
+    "availability": ["Sunday", "Tuesday", "Thursday"]
   },
   {
-    "id":3,
+    "id": 3,
     "image": "https://i.ibb.co.com/HDyyVmfW/image-2.jpg",
     "name": "Dr. Nusrat Jahan",
     "education": "MBBS, DGO",
@@ -33,10 +35,11 @@
     "registration_number": "BMC-58341",
     "designation": "Assistant Professor",
     "workplace": "Green Life Hospital",
-    "fee": 700
+    "fee": 700,
+    "availability": ["Monday", "Wednesday", "Friday"]
   },
   {
-    "id":4,
+    "id": 4,
     "image": "https://i.ibb.co.com/JjTLGMMh/image-3.jpg",
     "name": "Dr. Mahfuz Rahman",
     "education": "MBBS, FCPS (Surgery)",
@@ -45,10 +48,11 @@
     "registration_number": "BMC-61289",
     "designation": "Consultant",
     "workplace": "Labaid Hospital",
-    "fee": 1000
+    "fee": 1000,
+    "availability": ["Sunday", "Tuesday", "Thursday"]
   },
   {
-    "id":5,
+    "id": 5,
     "image": "https://i.ibb.co.com/FLW85Bwb/image-4.jpg",
     "name": "Dr. Farhana Amin",
     "education": "MBBS, MD (Pediatrics)",
@@ -57,10 +61,11 @@
     "registration_number": "BMC-70245",
     "designation": "Associate Professor",
     "workplace": "Shishu Hospital",
-    "fee": 850
+    "fee": 850,
+    "availability": ["Saturday", "Tuesday", "Thursday"]
   },
   {
-    "id":6,
+    "id": 6,
     "image": "https://i.ibb.co.com/kshJYnNv/image-5.jpg",
     "name": "Dr. Kazi Rafiq",
     "education": "MBBS, FCPS (Medicine)",
@@ -69,10 +74,11 @@
     "registration_number": "BMC-33891",
     "designation": "Consultant",
     "workplace": "Ibn Sina Diagnostic Center",
-    "fee": 900
+    "fee": 900,
+    "availability": ["Monday", "Wednesday", "Friday"]
   },
   {
-    "id":7,
+    "id": 7,
     "image": "https://i.ibb.co.com/XxwCPP3J/image-7.jpg",
     "name": "Dr. Sohana Hossain",
     "education": "MBBS, MS (ENT)",
@@ -81,10 +87,11 @@
     "registration_number": "BMC-45876",
     "designation": "Registrar",
     "workplace": "Popular Diagnostic Center, Shyamoli",
-    "fee": 750
+    "fee": 750,
+    "availability": ["Sunday", "Wednesday", "Friday"]
   },
   {
-    "id":8,
+    "id": 8,
     "image": "https://i.ibb.co.com/cH4cS9y/image-8.jpg",
     "name": "Dr. Rahat Chowdhury",
     "education": "MBBS, FCPS (Orthopedics)",
@@ -93,10 +100,11 @@
     "registration_number": "BMC-98125",
     "designation": "Consultant",
     "workplace": "United Hospital, Gulshan",
-    "fee": 1100
+    "fee": 1100,
+    "availability": ["Saturday", "Monday", "Thursday"]
   },
   {
-    "id":9,
+    "id": 9,
     "image": "https://i.ibb.co.com/W4ZTssn4/image-9.jpg",
     "name": "Dr. Nilufa Yasmin",
     "education": "MBBS, MD (Neurology)",
@@ -105,10 +113,11 @@
     "registration_number": "BMC-12457",
     "designation": "Senior Consultant",
     "workplace": "National Institute of Neurosciences",
-    "fee": 1300
+    "fee": 1300,
+    "availability": ["Monday", "Tuesday", "Thursday"]
   },
   {
-    "id":10,
+    "id": 10,
     "image": "https://i.ibb.co.com/v71TNSP/image-10.jpg",
     "name": "Dr. Abdullah Al Noman",
     "education": "MBBS, M.Phil (Psychiatry)",
@@ -117,10 +126,11 @@
     "registration_number": "BMC-77890",
     "designation": "Medical Officer",
     "workplace": "Bangabandhu Sheikh Mujib Medical University (BSMMU)",
-    "fee": 700
+    "fee": 700,
+    "availability": ["Sunday", "Tuesday", "Friday"]
   },
   {
-    "id":11,
+    "id": 11,
     "image": "https://i.ibb.co.com/WNjRGM3p/image-11.jpg",
     "name": "Dr. Tamanna Haque",
     "education": "MBBS, FCPS (Dermatology)",
@@ -129,10 +139,11 @@
     "registration_number": "BMC-33489",
     "designation": "Consultant",
     "workplace": "Evercare Hospital Dhaka",
-    "fee": 950
+    "fee": 950,
+    "availability": ["Saturday", "Wednesday", "Thursday"]
   },
   {
-    "id":12,
+    "id": 12,
     "image": "https://i.ibb.co.com/mCH2cPsz/image-12.jpg",
     "name": "Dr. Imran Kabir",
     "education": "MBBS, MD (Nephrology)",
@@ -141,6 +152,7 @@
     "registration_number": "BMC-99211",
     "designation": "Associate Consultant",
     "workplace": "Kidney Foundation Hospital",
-    "fee": 1050
+    "fee": 1050,
+    "availability": ["Sunday", "Monday", "Wednesday"]
   }
 ]

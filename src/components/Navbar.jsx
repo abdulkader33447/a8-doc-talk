@@ -29,18 +29,18 @@ const Navbar = () => {
               tabIndex={0}
               className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
-              <li>
-                <NavLink className={({isActive})=>(isActive?'text-blue-800 underline-offset-4':'')}>Home</NavLink>
-              </li>
-              <li>
-                <a>Booking</a>
-              </li>
-              <li>
-                <a>Blogs</a>
-              </li>
-              <li>
-                <a>Contact</a>
-              </li>
+              <NavLink to="/" >
+              <li>Home</li>
+            </NavLink>
+            <NavLink to="/booking" className={({isActive})=>isActive?'text-blue-800 text-[16px] underline':''}>
+              <li>Booking</li>
+            </NavLink>
+            <NavLink to="/blogs" className={({isActive})=>isActive?'text-blue-800  text-[16px] underline':''}>
+              <li>Blogs</li>
+            </NavLink>
+            <NavLink to="/contact" className={({isActive})=>isActive?'text-blue-800  text-[16px] underline':''}>
+              <li>Contact</li>
+            </NavLink>
             </ul>
           </div>
           <div className="flex cursor-pointer items-center justify-center">
@@ -49,19 +49,19 @@ const Navbar = () => {
           </div>
         </div>
         <div className="navbar-center hidden sm:flex">
-          <ul className="menu menu-horizontal px-1 text-lg">
-            <li>
-              <a>Home</a>
-            </li>
-            <li>
-              <a>Booking</a>
-            </li>
-            <li>
-              <a>Blogs</a>
-            </li>
-            <li>
-              <a>Contact</a>
-            </li>
+          <ul className="sm:flex gap-5 px-1 text-lg">
+            <NavLink to="/" >
+              <li>Home</li>
+            </NavLink>
+            <NavLink to="/booking" className={({isActive})=>isActive?'text-blue-800 text-xl underline':''}>
+              <li>Booking</li>
+            </NavLink>
+            <NavLink to="/blogs" className={({isActive})=>isActive?'text-blue-800 text-xl underline':''}>
+              <li>Blogs</li>
+            </NavLink>
+            <NavLink to="/contact" className={({isActive})=>isActive?'text-blue-800 text-xl underline':''}>
+              <li>Contact</li>
+            </NavLink>
           </ul>
         </div>
         <div className="navbar-end">

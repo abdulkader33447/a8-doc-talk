@@ -3,7 +3,7 @@ import heroImgOne from "../assets/Frame 2087325956.png";
 
 const Hero = () => {
   return (
-    <div className="sm:w-11/12 w-11/12 mx-auto">
+    <div className="sm:w-11/12 w-11/12 mx-auto bg-gradient-to-b from-[#EFEFEF] to-[#FFFFFF] sm:p-10 p-5 rounded-xl border-3 border-white">
       <div className="lg:w-[1100px] mx-auto sm:gap-5 gap-4 flex flex-col items-center justify-center">
         <h1 className="text-center lg:text-5xl md:-text-4xl text-3xl font-bold">
           Dependable Care, Backed by Trusted Professionals.
@@ -14,21 +14,21 @@ const Hero = () => {
           checkup or urgent consultation, book appointments in minutes and
           receive quality care you can trust.
         </p>
-        <div className="flex items-center justify-center mb-7 sm:flex-row gap-5 flex-col">
+        <div className="flex items-center justify-center mb-7 md:flex-col lg:flex-con xl:flex-row gap-5 flex-col">
           <input
-            className="bg-white rounded-full md:w-[550px] lg:w-[650px] w-70 py-2 px-5 focus:outline-none"
+            className="bg-white border-1 border-[#181818]/15 rounded-full md:w-[550px] lg:w-[650px] w-70 py-2 px-5 focus:outline-none"
             type="text"
             placeholder="Search any doctor..."
           />
-          <button className="btn w-30 rounded-full bg-[#176AE5] text-white">
+          <button className="btn w-30 rounded-full bg-[#176AE5] text-white font-bold">
             Search Now
           </button>
         </div>
       </div>
 
-      <div className="flex sm:flex-row flex-col gap-5 items-center justify-center sm:w-10/12 w-11/12 mx-auto">
-        <img className="" src={heroImgOne} alt="" />
-        <img className="" src={heroImgOne} alt="" />
+      <div className="flex xl:flex-row md:flex-col flex-col gap-5 items-center justify-center sm:w-10/12 w-11/12 mx-auto">
+        <img className="md:w-10/12" src={heroImgOne} alt="" />
+        <img className="md:w-10/12" src={heroImgOne} alt="" />
       </div>
     </div>
   );
