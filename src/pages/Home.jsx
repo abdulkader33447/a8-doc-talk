@@ -9,11 +9,13 @@ const Home = () => {
   const data = useLoaderData();
   // console.log(data)
 
+  const [doctors,setDoctors] = useState(data)
+
   // const [doctors,setDoctors]=useState()
   return (
     <div>
       <Hero/>
-      <DoctorsContainer data={data} />
+      <DoctorsContainer doctors={doctors} />
     </div>
   );
 };
