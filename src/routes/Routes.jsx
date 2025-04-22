@@ -25,6 +25,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "/booking",
+        loader: () => fetch("../doctors.json"),
         Component: BookingPage,
         hydrateFallbackElement: (
           <p className="text-center min-h-[calc(100vh-288px)]">
@@ -60,6 +61,7 @@ export const router = createBrowserRouter([
         loader: () => fetch("../doctors.json"),
         element: <DoctorDetailPage />,
       },
+      
     ],
   },
 ]);

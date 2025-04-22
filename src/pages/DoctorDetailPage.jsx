@@ -1,19 +1,25 @@
-
-import { CircleAlert } from "lucide-react";
+// import { ToastContainer, toast } from "react-toastify";
 import React from "react";
-import { useLoaderData, useParams } from "react-router";
-
-
+import {
+  Link,
+  NavLink,
+  useLoaderData,
+  useNavigate,
+  useParams,
+} from "react-router";
+import { addToStoredDB } from "../utility/addToDB";
 
 const DoctorDetailPage = () => {
   const data = useLoaderData();
   // console.log(data);
 
+  const navigate = useNavigate();
+
   const { id } = useParams();
   // console.log(id);
 
   const singleDoctor = data.find((doctor) => doctor.id === parseInt(id));
-  console.log(singleDoctor);
+  // console.log(singleDoctor);
 
   const {
     designation,
@@ -27,6 +33,14 @@ const DoctorDetailPage = () => {
     workplace,
     availability,
   } = singleDoctor;
+
+  const handleBookAppointment = (id) => {
+    const isBooked= addToStoredDB(id);
+    if(isBooked){
+
+      navigate("/booking");
+    }
+  };
 
   return (
     <div className="sm:w-9/12 w-11/12 mx-auto my-10">
@@ -58,17 +72,23 @@ const DoctorDetailPage = () => {
             ® Reg No:{registration_number}
           </h1>
           <p className="border border-dashed border-gray-400 my-4"></p>
-          <div className="flex sm:items-center sm:flex-row flex-wrap gap-2 my-5">Availability : 
-            {
-              singleDoctor.availability.map((day,index)=>(
-                <span key={index} className="bg-[#FFA000]/10 rounded-full px-2 py-1 sm:w-auto w-fit border border-[#FFA000]/20 text-[#FFA000]"> {day}</span>
-              ))
-            }
+          <div className="flex sm:items-center sm:flex-row flex-wrap gap-2 my-5">
+            Availability :
+            {singleDoctor.availability.map((day, index) => (
+              <span
+                key={index}
+                className="bg-[#FFA000]/10 rounded-full px-2 py-1 sm:w-auto w-fit border border-[#FFA000]/20 text-[#FFA000]"
+              >
+                {" "}
+                {day}
+              </span>
+            ))}
           </div>
           <p>
             <span className="font-bold">Consultation Fee: </span>
-            <span className="font-bold text-[#176AE5]">Taka :  {fee}</span> {" "}
-            <span className=" text-gray-500">(incl. Vat)</span> <span className="text-[#176AE5]">Per consultation</span>
+            <span className="font-bold text-[#176AE5]">Taka : {fee}</span>{" "}
+            <span className=" text-gray-500">(incl. Vat)</span>{" "}
+            <span className="text-[#176AE5]">Per consultation</span>
           </p>
         </div>
       </div>
@@ -76,12 +96,26 @@ const DoctorDetailPage = () => {
         <h1 className="text-center text-xl font-bold">Book an Appointment</h1>
         <p className="border border-dashed border-gray-400 my-4"></p>
         <div className="flex sm:flex-row flex-col items-center sm:justify-between gap-2">
-          <h1 className="font-bold text-black sm:text-xl text-lg">Availability</h1>
-          <p className="bg-[#09982F]/15 text-[#09982F] rounded-full px-2 py-[2px] border border-[#09982F]/30">Doctor Available Today</p>
+          <h1 className="font-bold text-black sm:text-xl text-lg">
+            Availability
+          </h1>
+          <p className="bg-[#09982F]/15 text-[#09982F] rounded-full px-2 py-[2px] border border-[#09982F]/30">
+            Doctor Available Today
+          </p>
         </div>
         <p className="border border-dotted border-gray-400 my-4"></p>
-        <button className="bg-[#176AE5] text-white rounded-full w-full p-2 sm:text-xl text-lg hover:bg-[#176AE5]/20 hover:text-[#176AE5] border hover:border-[#176AE5]/50">Book Appointment Now</button>
-        
+
+        <button
+          onClick={(e) => {
+            e.preventDefault();
+            handleBookAppointment(id);
+          }}
+          className="bg-[#176AE5] cursor-pointer text-white rounded-full w-full p-2 text-center sm:text-xl text-lg hover:bg-[#176AE5]/20 hover:text-[#176AE5] border hover:border-[#176AE5]/50"
+        >
+          Book Appointment Now
+        </button>
+
+        {/* <ToastContainer /> */}
       </div>
     </div>
   );
