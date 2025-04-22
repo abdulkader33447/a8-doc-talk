@@ -16,7 +16,7 @@ const Hero = () => {
         </p>
         <div className="flex items-center justify-center mb-7 md:flex-col lg:flex-con xl:flex-row gap-5 flex-col">
           <input
-            className="bg-white border-1 border-[#181818]/15 rounded-full md:w-[550px] lg:w-[650px] w-70 py-2 px-5 focus:outline-none"
+            className="bg-white border-1 border-[#181818]/15 rounded-full md:w-[550px] lg:w-[650px] w-65 py-2 px-5 focus:outline-none"
             type="text"
             placeholder="Search any doctor..."
           />
