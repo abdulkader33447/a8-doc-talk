@@ -3,6 +3,7 @@ import { useLoaderData } from "react-router";
 
 import DoctorsContainer from "../components/DoctorsContainer";
 import Hero from "../components/Hero";
+import Provide from "../components/Provide";
 
 
 const Home = () => {
@@ -17,6 +18,7 @@ const Home = () => {
     <div>
       <Hero />
       <DoctorsContainer doctors={doctors} />
+      <Provide/>
     </div>
   );
 };

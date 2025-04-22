@@ -1,2 +1,9 @@
 @import "tailwindcss";
 @plugin "daisyui";
+
+/* .chart {
+  background-color: aqua;
+  width: 95% !important;
+  height: 200px !important;
+
+} */

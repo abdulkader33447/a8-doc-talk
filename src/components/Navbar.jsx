@@ -65,7 +65,7 @@ const Navbar = () => {
           </ul>
         </div>
         <div className="navbar-end">
-          <a className="btn bg-[#176AE5] text-white rounded-full sm:text-lg">Emergency</a>
+          <a className="btn bg-[#176AE5] text-white rounded-full sm:text-lg text-[13px]">Emergency</a>
         </div>
       </div>
     </div>

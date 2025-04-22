@@ -17,7 +17,7 @@ const Provide = () => {
           various specialties — all at your convenience.{" "}
         </p>
       </div>
-      <div className="grid w-full mx-auto md:grid-cols-2 grid-cols-1 sm:gap-10 gap-5">
+      <div className="grid w-full mx-auto lg:grid-cols-4 md:grid-cols-2 grid-cols-1 sm:gap-10 gap-5">
         <div className="bg-white pt-11 px-10 rounded-xl sm:w-[350px] h-70">
           <img src={successDoctorImg} alt="" />
           <h1 className="text-5xl my-4 font-bold"><CountUp start={0} end={199} duration={30.75}/>+

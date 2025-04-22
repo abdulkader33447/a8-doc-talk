@@ -5,16 +5,16 @@ const DoctorsCard = ({ doctor }) => {
   // console.log(doctor);
 
   const {
-    designation,
+    
     education,
     experience,
-    fee,
+    
     id,
     image,
     name,
     registration_number,
     speciality,
-    workplace,
+    
   } = doctor;
   return (
     <div>
