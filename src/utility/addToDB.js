@@ -11,7 +11,7 @@ export const getStoredAppointment = () => {
   }
 };
 
-export const addToStoredDB = (id) => {
+export const addToStoredDB = (id,doctorName) => {
   const storedBookingData = getStoredAppointment();
 
   if (storedBookingData.includes(id)) {
@@ -24,7 +24,7 @@ export const addToStoredDB = (id) => {
     // console.log(storedBookingData);
     const data = JSON.stringify(storedBookingData);
     localStorage.setItem("bookingList", data);
-    toast.success("You successfully book a appointment");
+    toast.success(`an appointment with "${doctorName}" has been successfully booked!`);
     
     return true;
   }
