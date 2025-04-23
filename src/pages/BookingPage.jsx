@@ -48,7 +48,7 @@ const BookingPage = () => {
           </h1>
           <p className="text-center sm:text-xl">Go to home page and book a appointment</p>
           <button className="btn bg-[#176AE5] text-white rounded-full hover:border-[#176AE5] hover:bg-[#176AE5]/15 hover:text-[#176AE5]  mt-7">
-            <Link to="/">Go to home page</Link>
+            <Link to="/" viewTransition>Go to home page</Link>
           </button>
         </div>
       ) : (

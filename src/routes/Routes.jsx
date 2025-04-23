@@ -16,52 +16,31 @@ export const router = createBrowserRouter([
       {
         path: "/",
         element: <Home />,
-        hydrateFallbackElement: (
-          <p className="text-center min-h-[calc(100vh-288px)]">
-            <span className="loading loading-bars loading-xl"></span>
-          </p>
-        ),
+        hydrateFallbackElement: <p />,
         loader: () => fetch("../doctors.json"),
       },
       {
         path: "/booking",
         loader: () => fetch("../doctors.json"),
         Component: BookingPage,
-        hydrateFallbackElement: (
-          <p className="text-center min-h-[calc(100vh-288px)]">
-            <span className="loading loading-bars loading-xl"></span>
-          </p>
-        ),
+        hydrateFallbackElement: <p />,
       },
       {
         path: "/blogs",
         Component: BlogsPage,
-        hydrateFallbackElement: (
-          <p className="text-center min-h-[calc(100vh-288px)]">
-            <span className="loading loading-bars loading-xl"></span>
-          </p>
-        ),
+        hydrateFallbackElement: <p />,
       },
       {
         path: "/contact",
         Component: ContactPage,
-        hydrateFallbackElement: (
-          <p className="text-center min-h-[calc(100vh-288px)]">
-            <span className="loading loading-bars loading-xl"></span>
-          </p>
-        ),
+        hydrateFallbackElement: <p />,
       },
       {
         path: "/doctorDetail/:id",
-        hydrateFallbackElement: (
-          <p className="text-center min-h-[calc(100vh-288px)]">
-            <span className="loading loading-bars loading-xl"></span>
-          </p>
-        ),
+        hydrateFallbackElement: <p />,
         loader: () => fetch("../doctors.json"),
         element: <DoctorDetailPage />,
       },
-      
     ],
   },
 ]);
