@@ -1,16 +1,22 @@
 import React, { useEffect, useState } from "react";
 import { Link, useLoaderData } from "react-router";
 import { getStoredAppointment } from "../utility/addToDB";
-import { BarChart, Line } from "recharts";
+// import { BarChart, Line } from "recharts";
+import { removeFromStoredDB } from "../utility/removeFromDB";
 
 const BookingPage = () => {
   const [bookingList, setBookingList] = useState([]);
   // console.log(bookingList);
 
   // const navigate = useNavigate();
- 
-  const data = useLoaderData();
+
+  const data = useLoaderData() || [];
   // console.log(data);
+
+  // const {id} = useParams()
+  // console.log(id)
+
+  // const bookedDoctor = data.map((doctor)=>doctor.id ===parseInt(id))
 
   useEffect(() => {
     const storedBookingData = getStoredAppointment();
@@ -25,11 +31,15 @@ const BookingPage = () => {
     // console.log(myAppointmentsBookList);
 
     setBookingList(myAppointmentsBookList);
-  }, [data]);
+  }, []);
   // console.log(bookingList);
 
-  const handleCancelAppointment = () => {
-    console.log("hello cancel");
+  const handleCancelAppointment = (id) => {
+    removeFromStoredDB(id);
+
+    const updatedList = bookingList.filter((doctor) => doctor.id !== id);
+    setBookingList(updatedList)
+    console.log("hello cancel", id);
   };
 
   return (
@@ -43,9 +53,7 @@ const BookingPage = () => {
             Go to home page and book a appointment
           </p>
           <button className="btn bg-[#176AE5] text-white rounded-full hover:border-[#176AE5] hover:bg-[#176AE5]/15 hover:text-[#176AE5]  mt-7">
-            <Link to="/" viewTransition>
-              Book an Appointment
-            </Link>
+            <Link to="/">Book an Appointment</Link>
           </button>
         </div>
       ) : (
@@ -71,10 +79,10 @@ const BookingPage = () => {
                 <p className="border border-dashed border-gray-300 my-4"></p>
                 <div className="flex sm:flex-row flex-col gap-2 sm:justify-between my-5">
                   <p>{doctor.education}</p>
-                  <p>Appointment Fee : {doctor.fee}</p>
+                  <p>Appointment Fee : {doctor.fee}tk</p>
                 </div>
                 <button
-                  onClick={handleCancelAppointment}
+                  onClick={() => handleCancelAppointment(doctor.id)}
                   className="text-[#FF0000] cursor-pointer  rounded-full w-full p-2 text-center sm:text-xl text-lg hover:bg-[#FF0000]/10 hover:text-[#FF0000] border hover:border-[#FF0000]/50"
                 >
                   Cancel Appointment

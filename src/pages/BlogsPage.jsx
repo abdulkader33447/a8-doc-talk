@@ -16,7 +16,7 @@ const BlogsPage = () => {
         {data.map((blog) => (
           <div key={blog.id}>
             <div className="bg-white my-8 rounded-xl p-4">
-              <h1 className="sm:text-xl text-sm font-semibold">
+              <h1 className="sm:text-xl text-lg font-semibold">
                 {blog.question}
               </h1>
               <p className="border border-dashed border-gray-300 my-3"></p>
