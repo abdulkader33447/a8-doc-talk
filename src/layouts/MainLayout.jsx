@@ -2,7 +2,7 @@ import React from "react";
 import { Outlet, useNavigation } from "react-router";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import LoadingSpinner from "../loadingSpiner/LoadingSpinner";
+import LoadingSpinner from "../loadingSpinner/LoadingSpinner";
 
 const MainLayout = () => {
   const navigation = useNavigation();

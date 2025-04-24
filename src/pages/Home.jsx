@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+// import React, { useState } from "react";
 import { useLoaderData } from "react-router";
 
 import DoctorsContainer from "../components/DoctorsContainer";
@@ -11,13 +11,13 @@ const Home = () => {
   const data = useLoaderData();
   // console.log(data)
 
-  const [doctors, setDoctors] = useState(data);
+  // const [doctors, setDoctors] = useState(data);
 
   // const [doctors,setDoctors]=useState()
   return (
     <div>
       <Hero />
-      <DoctorsContainer doctors={doctors} />
+      <DoctorsContainer data={data} />
       <Provide/>
     </div>
   );

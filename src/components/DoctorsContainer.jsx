@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import DoctorsCard from "./DoctorsCard";
 
-const DoctorsContainer = ({ doctors }) => {
+const DoctorsContainer = ({ data }) => {
   // console.log(doctors);
 
   const [displayDoctors, setDisplayDoctors] = useState([]);
@@ -9,11 +9,11 @@ const DoctorsContainer = ({ doctors }) => {
 
   useEffect(() => {
     if (showAll) {
-      setDisplayDoctors(doctors);
+      setDisplayDoctors(data);
     } else {
-      setDisplayDoctors(doctors.slice(0, 6));
+      setDisplayDoctors(data.slice(0, 6));
     }
-  }, [doctors, showAll]);
+  }, [data, showAll]);
 
   return (
     <div className="py-14 sm:w-10/12 w-11/12 mx-auto">
@@ -30,7 +30,7 @@ const DoctorsContainer = ({ doctors }) => {
       <div className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-5">
         {displayDoctors.map((doctor) => (
           <DoctorsCard key={doctor.id} doctor={doctor} />
-        ))}
+        ))} 
       </div>
       <div className="text-center mt-5 ">
         <button

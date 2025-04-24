@@ -15,7 +15,7 @@ export const addToStoredDB = (id,doctorName) => {
   const storedBookingData = getStoredAppointment();
 
   if (storedBookingData.includes(id)) {
-    toast.warn("Already booked !", {
+    toast.error(`an appointment with "${doctorName}" has been already  booked!`, {
       position: "top-right",
     });
     return false;

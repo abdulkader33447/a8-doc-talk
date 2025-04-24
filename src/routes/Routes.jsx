@@ -16,28 +16,49 @@ export const router = createBrowserRouter([
       {
         path: "/",
         element: <Home />,
-        hydrateFallbackElement: <p />,
+        hydrateFallbackElement: (
+          <p className="text-center py-30">
+            <span className="loading loading-spinner text-info w-15 h-15"></span>
+          </p>
+        ),
         loader: () => fetch("../doctors.json"),
       },
       {
         path: "/booking",
         loader: () => fetch("../doctors.json"),
         Component: BookingPage,
-        hydrateFallbackElement: <p />,
+        hydrateFallbackElement: (
+          <p className="text-center py-30">
+            <span className="loading loading-spinner text-info w-15 h-15"></span>
+          </p>
+        ),
       },
       {
         path: "/blogs",
+        loader:()=> fetch("../blog.json"),
         Component: BlogsPage,
-        hydrateFallbackElement: <p />,
+        hydrateFallbackElement: (
+          <p className="text-center py-30">
+            <span className="loading loading-spinner text-info w-15 h-15"></span>
+          </p>
+        ),
       },
       {
         path: "/contact",
         Component: ContactPage,
-        hydrateFallbackElement: <p />,
+        hydrateFallbackElement: (
+          <p className="text-center py-30">
+            <span className="loading loading-spinner text-info w-15 h-15"></span>
+          </p>
+        ),
       },
       {
         path: "/doctorDetail/:id",
-        hydrateFallbackElement: <p />,
+        hydrateFallbackElement: (
+          <p className="text-center py-30">
+            <span className="loading loading-spinner text-info w-15 h-15"></span>
+          </p>
+        ),
         loader: () => fetch("../doctors.json"),
         element: <DoctorDetailPage />,
       },

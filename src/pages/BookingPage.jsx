@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Link, useLoaderData, useNavigate } from "react-router";
+import { Link, useLoaderData } from "react-router";
 import { getStoredAppointment } from "../utility/addToDB";
 import { BarChart, Line } from "recharts";
 
@@ -8,7 +8,7 @@ const BookingPage = () => {
   // console.log(bookingList);
 
   // const navigate = useNavigate();
-
+ 
   const data = useLoaderData();
   // console.log(data);
 
@@ -32,13 +32,6 @@ const BookingPage = () => {
     console.log("hello cancel");
   };
 
-  // const handleIfNoAppointment = () => {
-  //   const isBooked = addToStoredDB(id, name);
-  //   if (!isBooked) {
-  //     navigate("/booking");
-  //   }
-  // };
-
   return (
     <div className="my-7 sm:w-10/12 max:w-11/12 mx-auto">
       {bookingList.length === 0 ? (
@@ -46,9 +39,13 @@ const BookingPage = () => {
           <h1 className="sm:text-5xl text-2xl font-bold  text-center mb-2">
             No appointment yet
           </h1>
-          <p className="text-center sm:text-xl">Go to home page and book a appointment</p>
+          <p className="text-center sm:text-xl">
+            Go to home page and book a appointment
+          </p>
           <button className="btn bg-[#176AE5] text-white rounded-full hover:border-[#176AE5] hover:bg-[#176AE5]/15 hover:text-[#176AE5]  mt-7">
-            <Link to="/" viewTransition>Go to home page</Link>
+            <Link to="/" viewTransition>
+              Book an Appointment
+            </Link>
           </button>
         </div>
       ) : (

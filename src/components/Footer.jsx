@@ -49,13 +49,13 @@ const Footer = () => {
         </ul>
         <nav>
           <div className="grid grid-flow-col gap-4">
-            <a className="bg-white" href="https://www.facebook.com/" target="_blank">
+            <a className="bg-white" href="https://www.facebook.com/profile.php?id=100022417866700" target="_blank">
             <FaSquareFacebook className="w-7 h-7 text-[#018BFF]" />
             </a>
-            <a className="bg-white" href="https://x.com/" target="_blank">
+            {/* <a className="bg-white" href="https://x.com/" target="_blank">
             <FaSquareXTwitter className="w-6 h-7 te-[#0F0F0F] " />
-            </a>
-            <a className="bg-white" href="https://www.linkedin.com/" target="_blank">
+            </a> */}
+            <a className="bg-white" href="https://www.linkedin.com/in/abdul-kader-80a7a5350/" target="_blank">
             <BsLinkedin className="w-6 h-7 text-[#127DB7]" />
             </a>
             <a href="https://www.youtube.com/" target="_blank">
