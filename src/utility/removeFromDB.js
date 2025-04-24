@@ -1,6 +1,5 @@
 // import { toast } from "react-toastify";
 
-
 export const getStoredAppointment = () => {
   const storedDataSTR = localStorage.getItem("bookingList");
 
@@ -18,7 +17,6 @@ export const removeFromStoredDB = (id) => {
   const updatedBookingData = storedBookingData.filter(
     (storedId) => parseInt(storedId) !== parseInt(id)
   );
- 
 
   localStorage.setItem("bookingList", JSON.stringify(updatedBookingData));
   // console.log("Removed from localStorage:", id);
@@ -33,6 +31,6 @@ export const removeFromStoredDB = (id) => {
 //     );
 
 //     localStorage.setItem("bookingList", JSON.stringify(updatedBookingData));
-    
+
 //   }
 // };

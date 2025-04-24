@@ -3,8 +3,8 @@ import heroImgOne from "../assets/Frame 2087325956.png";
 
 const Hero = () => {
   return (
-    <div className="sm:w-11/12 w-11/12 my-5 mx-auto bg-gradient-to-b from-[#EFEFEF] to-[#FFFFFF] sm:p-10 p-5 rounded-xl border-3 border-white">
-      <div className="lg:w-[1100px] mx-auto sm:gap-5 gap-4 flex flex-col items-center justify-center">
+    <div className="sm:w-11/12 w-11/12 my-5 mx-auto bg-gradient-to-b from-[#EFEFEF] to-[#FFFFFF] sm:p-10 p-1 rounded-xl border-3 border-white">
+      <div className="lg:w-[1100px] mx-auto sm:gap-5 gap-4 flex flex-col  items-center justify-center">
         <h1 className="text-center lg:text-5xl md:-text-4xl text-3xl font-bold">
           Dependable Care, Backed by Trusted Professionals.
         </h1>
@@ -27,8 +27,8 @@ const Hero = () => {
       </div>
 
       <div className="flex xl:flex-row md:flex-col flex-col gap-5 items-center justify-center sm:w-10/12 w-11/12 mx-auto">
-        <img className="md:w-10/12" src={heroImgOne} alt="" />
-        <img className="md:w-10/12" src={heroImgOne} alt="" />
+        <img className="md:w-10/12 w-full " src={heroImgOne} alt="" />
+        <img className="md:w-10/12 sm:block hidden" src={heroImgOne} alt="" />
       </div>
     </div>
   );

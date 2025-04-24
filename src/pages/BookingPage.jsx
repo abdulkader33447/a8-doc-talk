@@ -3,6 +3,17 @@ import { Link, useLoaderData } from "react-router";
 import { getStoredAppointment } from "../utility/addToDB";
 // import { BarChart, Line } from "recharts";
 import { removeFromStoredDB } from "../utility/removeFromDB";
+import {
+  Bar,
+  BarChart,
+  ResponsiveContainer,
+  CartesianGrid,
+  Cell,
+  Tooltip,
+  XAxis,
+  YAxis,
+  LineChart,
+} from "recharts";
 
 const BookingPage = () => {
   const [bookingList, setBookingList] = useState([]);
@@ -13,10 +24,11 @@ const BookingPage = () => {
   const data = useLoaderData() || [];
   // console.log(data);
 
-  // const {id} = useParams()
-  // console.log(id)
-
-  // const bookedDoctor = data.map((doctor)=>doctor.id ===parseInt(id))
+  const chartData = bookingList.map((doctor) => ({
+    name: doctor.name,
+    fee: doctor.fee,
+  }));
+  // console.log(chartData);
 
   useEffect(() => {
     const storedBookingData = getStoredAppointment();
@@ -38,7 +50,7 @@ const BookingPage = () => {
     removeFromStoredDB(id);
 
     const updatedList = bookingList.filter((doctor) => doctor.id !== id);
-    setBookingList(updatedList)
+    setBookingList(updatedList);
     console.log("hello cancel", id);
   };
 
@@ -58,6 +70,15 @@ const BookingPage = () => {
         </div>
       ) : (
         <div>
+          <ResponsiveContainer width="100%" height={500}>
+            <BarChart data={chartData}>
+              <XAxis dataKey="name" />
+              <YAxis />
+              <Tooltip />
+              <Array type="monotony" />
+              <Bar dataKey="fee" fill="#176AE5" />
+            </BarChart>
+          </ResponsiveContainer>
           <div>
             <h1 className="text-2xl font-semibold text-center mb-2">
               My Today Appointments
